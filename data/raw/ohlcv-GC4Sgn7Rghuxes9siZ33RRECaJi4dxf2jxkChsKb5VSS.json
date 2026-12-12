@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:02.200Z",
+  "address": "GC4Sgn7Rghuxes9siZ33RRECaJi4dxf2jxkChsKb5VSS",
+  "response": {
+    "data": {
+      "id": "cdfed197-e786-4878-8bcd-049668d0807a",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821020,
+            0.000014040611836474383,
+            0.00003198505620364765,
+            0.000014040611836474383,
+            0.000031301932151813126,
+            535.3471829512912
+          ],
+          [
+            1796820960,
+            0.0000017363160722654473,
+            0.000014369194806773959,
+            0.0000013714584927857841,
+            0.000014040611836474383,
+            412.93669496855466
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Suits",
+        "symbol": "SOOTS",
+        "coingecko_coin_id": null,
+        "address": "ABT7HwMYJfBymayzXWcrURsGoj9T6k3RH4ctaBKmpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

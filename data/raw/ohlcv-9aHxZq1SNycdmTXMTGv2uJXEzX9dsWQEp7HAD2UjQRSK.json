@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:00:23.257Z",
+  "address": "9aHxZq1SNycdmTXMTGv2uJXEzX9dsWQEp7HAD2UjQRSK",
+  "response": {
+    "data": {
+      "id": "e9f4ab9c-9f1e-4d50-b45f-5db7911322df",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819340,
+            0.0011493350575512201,
+            0.0011493350575512201,
+            0.0011493350575512201,
+            0.0011493350575512201,
+            0.0005503453002877111
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "National Oil Asset Fund",
+        "symbol": "NOAF",
+        "coingecko_coin_id": null,
+        "address": "G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

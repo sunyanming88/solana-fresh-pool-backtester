@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T12:59:38.538Z",
+  "address": "6KTZ8Rj7KrnAJu1tb1jkCwU3xwRiw2PjgfyBBqz1bAG6",
+  "response": {
+    "data": {
+      "id": "ceef97b4-2fe4-441f-a4a3-931defd50b40",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            0.0000018789072910168045,
+            0.0000018810955062513334,
+            0.0000018789072910168045,
+            0.0000018810955062513334,
+            363.4669368796376
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Rust Bitcoin",
+        "symbol": "rBTC",
+        "coingecko_coin_id": null,
+        "address": "Af7HXKaM79dx8AGT1bMWAqwad7szTCvT4Dc1Vghky6vF"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:49.734Z",
+  "address": "DvemGSbjpR7mPvMMXL38tStZvD2FdgttK1s3dyS95DKA",
+  "response": {
+    "data": {
+      "id": "dad9fdd1-cd19-48bb-8998-5ec06fdefc7e",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            0.0000017298433345957003,
+            0.0000017298433345957003,
+            0.0000017295517087153687,
+            0.0000017295517087153687,
+            1.352469419406308
+          ],
+          [
+            1796819340,
+            0.0000017182639556639433,
+            0.0000017298433345957003,
+            0.0000017182639556639433,
+            0.0000017298433345957003,
+            11.295144229135488
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Republican",
+        "symbol": "REP",
+        "coingecko_coin_id": null,
+        "address": "By999bZamwf4n81MjYYbUosWyZRKxvs5cx4XZxEvpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

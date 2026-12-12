@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-12-09T13:03:06.013Z",
+  "address": "5GTomce5amwHs6tQoYxZW87DCTcCz4ggJ99pobNu7YCn",
+  "pool": {
+    "id": "solana_5GTomce5amwHs6tQoYxZW87DCTcCz4ggJ99pobNu7YCn",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.00000333525752401722572088148349575198490011700377076558890858246002",
+      "base_token_price_native_currency": "0.000000053942786260593",
+      "quote_token_price_usd": "0.0000036623223323806118722557549089756877477206701463292086878730505",
+      "quote_token_price_native_currency": "0.0000000592325688107745",
+      "base_token_price_quote_token": "0.9106946962",
+      "quote_token_price_base_token": "1.098062835",
+      "address": "5GTomce5amwHs6tQoYxZW87DCTcCz4ggJ99pobNu7YCn",
+      "name": "DEPE / PEPE",
+      "pool_name": "DEPE / PEPE",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:29:12Z",
+      "fdv_usd": "3335.257524",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "7.195",
+        "m15": "7.195",
+        "m30": "-4.318",
+        "h1": "-16.212",
+        "h6": "-16.212",
+        "h24": "-16.212"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        },
+        "m15": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        },
+        "m30": {
+          "buys": 4,
+          "sells": 7,
+          "buyers": 4,
+          "sellers": 7,
+          "unique_traders": 9
+        },
+        "h1": {
+          "buys": 30,
+          "sells": 28,
+          "buyers": 25,
+          "sellers": 24,
+          "unique_traders": 26
+        },
+        "h6": {
+          "buys": 30,
+          "sells": 28,
+          "buyers": 25,
+          "sellers": 24,
+          "unique_traders": 26
+        },
+        "h24": {
+          "buys": 30,
+          "sells": 28,
+          "buyers": 25,
+          "sellers": 24,
+          "unique_traders": 26
+        }
+      },
+      "volume_usd": {
+        "m5": "184.0380330394",
+        "m15": "184.0380330394",
+        "m30": "571.4841669603",
+        "h1": "2615.3021151607",
+        "h6": "2615.3021151607",
+        "h24": "2615.3021151607"
+      },
+      "reserve_in_usd": "2640.7063",
+      "locked_liquidity_percentage": "100.0",
+      "launchpad_details": {
+        "graduation_percentage": 5.8,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_DtVTS86amYq9PR2HmaGDZjq8vJgYUxPyQ5PCtZ1JK3mc",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pump-fun",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

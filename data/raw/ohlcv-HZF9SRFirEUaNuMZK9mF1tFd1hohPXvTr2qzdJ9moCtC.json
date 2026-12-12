@@ -1,0 +1,52 @@
+{
+  "fetched_at": "2026-12-09T12:59:32.904Z",
+  "address": "HZF9SRFirEUaNuMZK9mF1tFd1hohPXvTr2qzdJ9moCtC",
+  "response": {
+    "data": {
+      "id": "bfcf719e-3944-4061-8dd1-3bbdc2c66ab1",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820240,
+            0.000003354484546787033,
+            0.00000338186451343102,
+            0.0000031710784396195655,
+            0.00000338186451343102,
+            186.53846273906055
+          ],
+          [
+            1796819700,
+            0.0000033068168272598913,
+            0.000003354484546787033,
+            0.0000032679854539943527,
+            0.000003354484546787033,
+            153.89890459740167
+          ],
+          [
+            1796819400,
+            0.0000039898228554033206,
+            0.00000405962477123369,
+            0.0000032245972293768717,
+            0.0000033068168272598913,
+            1174.0170033283007
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Foocoin",
+        "symbol": "FOOCOIN",
+        "coingecko_coin_id": null,
+        "address": "Av3fumAoYbHVM3ESCmnytTxepGFqVCUoM1v6UEiGpump"
+      },
+      "quote": {
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "coingecko_coin_id": "wrapped-btc-wormhole",
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+      }
+    }
+  }
+}

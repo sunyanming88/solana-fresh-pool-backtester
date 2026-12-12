@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:00:56.374Z",
+  "address": "GxEHVkk6R7EYYabKwitNvnHazFNNb4QpYbXV85BnjLmH",
+  "response": {
+    "data": {
+      "id": "756c883c-2db5-4d3a-97f5-825664e41293",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821020,
+            0.0000032581252344469404,
+            0.000003369896147465497,
+            0.000003221548933820589,
+            0.000003221548933820589,
+            151.39643152127724
+          ],
+          [
+            1796820960,
+            0.0000032581252344469404,
+            0.0000032581252344469404,
+            0.0000032581252344469404,
+            0.0000032581252344469404,
+            151.37271352818325
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "bee tea sea",
+        "symbol": "BTC",
+        "coingecko_coin_id": null,
+        "address": "qvuQeRWRRYBvZtwHWt3rwrpjT6LaYfWs8SvwtbRXy5i"
+      },
+      "quote": {
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "coingecko_coin_id": "wrapped-btc-wormhole",
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+      }
+    }
+  }
+}

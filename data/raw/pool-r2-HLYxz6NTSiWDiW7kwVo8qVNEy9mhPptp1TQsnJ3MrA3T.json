@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-12-09T13:02:44.006Z",
+  "address": "HLYxz6NTSiWDiW7kwVo8qVNEy9mhPptp1TQsnJ3MrA3T",
+  "pool": {
+    "id": "solana_HLYxz6NTSiWDiW7kwVo8qVNEy9mhPptp1TQsnJ3MrA3T",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.0000480679434412718869064451534055173768266847208010245008425917167",
+      "base_token_price_native_currency": "0.000000750245874387373",
+      "quote_token_price_usd": "61.815754852642061372715053163450434241680678679",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.0000007502458744",
+      "quote_token_price_base_token": "1332896.36656325",
+      "address": "HLYxz6NTSiWDiW7kwVo8qVNEy9mhPptp1TQsnJ3MrA3T",
+      "name": "Jackson / SOL",
+      "pool_name": "Jackson / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:30:03Z",
+      "fdv_usd": "48067.94344",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "718.088",
+        "h1": "718.088",
+        "h6": "718.088",
+        "h24": "718.088"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 175,
+          "sells": 169,
+          "buyers": 161,
+          "sellers": 125,
+          "unique_traders": 163
+        },
+        "h1": {
+          "buys": 175,
+          "sells": 169,
+          "buyers": 161,
+          "sellers": 125,
+          "unique_traders": 163
+        },
+        "h6": {
+          "buys": 175,
+          "sells": 169,
+          "buyers": 161,
+          "sellers": 125,
+          "unique_traders": 163
+        },
+        "h24": {
+          "buys": 175,
+          "sells": 169,
+          "buyers": 161,
+          "sellers": 125,
+          "unique_traders": 163
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "2930.4982252594",
+        "h1": "2930.4982252594",
+        "h6": "2930.4982252594",
+        "h24": "2930.4982252594"
+      },
+      "reserve_in_usd": "0.0",
+      "locked_liquidity_percentage": null,
+      "launchpad_details": {
+        "graduation_percentage": 100,
+        "completed": true,
+        "completed_at": "2026-12-09T12:38:34.000Z",
+        "migrated_destination_pool_address": "4P7DV57tE76EaQn3omnj8e3D1DohgZxSLd3SnGEeriKZ"
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_FbxRu1iZBjHymS9JYcf6v3cNkav4JpaUx1k4H5Tr9EEy",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "meteora-dbc",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:58.147Z",
+  "address": "DpaDs3kaQJVx3i3FPPcjr3bZgM48MvXnJ8MJwhqbQUC6",
+  "response": {
+    "data": {
+      "id": "ce1cd5c6-6fcd-4317-bae3-a142f2d06ca3",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            4.3302108333717894e-7,
+            4.3302108333717894e-7,
+            3.7253371658152845e-7,
+            3.7253371658152845e-7,
+            0.9321873913550839
+          ],
+          [
+            1796819340,
+            0.000001713465174300949,
+            0.000002205360115002017,
+            3.7419445927675443e-7,
+            4.3302108333717894e-7,
+            239.88580923114364
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Solana Queen",
+        "symbol": "SOLQUEEN",
+        "coingecko_coin_id": null,
+        "address": "Ga5dYHfWaBVqgmbZw4SXPP3ethPUFWTssf1GYeJspump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

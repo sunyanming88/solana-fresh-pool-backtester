@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Fresh-Pool Backtester — what actually happens if you buy the launch</title>
+<style>
+  :root { --ink:#191926; --muted:#5b5b6b; --paper:#faf9f5; --card:#ffffff; --line:#e6e2d9;
+    --purple:#7c3aed; --green:#0e9f6e; --red:#d92d20; --amber:#b54708; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--paper); color:var(--ink); font-family:Georgia,'Times New Roman',serif; line-height:1.5; }
+  .wrap { max-width:1060px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-bottom:3px solid var(--ink); padding-bottom:18px; margin-bottom:8px; }
+  .kicker { font-family:ui-monospace,Menlo,monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--purple); }
+  h1 { font-size:42px; line-height:1.08; margin:10px 0 8px; letter-spacing:-.01em; }
+  .dek { font-size:18px; color:var(--muted); max-width:780px; font-style:italic; }
+  .dateline { font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--muted); margin-top:12px; }
+  .dateline b { color:var(--ink); }
+  .findings { background:var(--ink); color:#f5f2ea; border-radius:12px; padding:22px 26px; margin:22px 0 26px; }
+  .findings h2 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#c4b5fd; font-family:ui-monospace,Menlo,monospace; margin-bottom:12px; }
+  .findings ol { padding-left:20px; }
+  .findings li { margin:9px 0; font-size:17px; line-height:1.45; }
+  .findings li b { color:#a7f3d0; }
+  .kpis { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin:0 0 26px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 14px 12px; }
+  .kpi .v { font-size:26px; font-weight:700; font-family:ui-monospace,Menlo,monospace; letter-spacing:-.02em; }
+  .kpi .v.neg { color:var(--red); } .kpi .v.pos { color:var(--green); }
+  .kpi .l { font-size:12px; color:var(--muted); margin-top:2px; line-height:1.35; }
+  section { margin:30px 0; }
+  section h2 { font-size:24px; margin-bottom:4px; }
+  section h2 .num { color:var(--purple); }
+  .sub { color:var(--muted); font-size:15px; margin-bottom:14px; max-width:820px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; }
+  .card h3 { font-size:16px; margin-bottom:10px; font-family:ui-monospace,Menlo,monospace; letter-spacing:.02em; }
+  table { width:100%; border-collapse:collapse; font-size:14px; font-family:ui-sans-serif,system-ui,sans-serif; }
+  th { text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); border-bottom:2px solid var(--ink); padding:6px 8px; }
+  td { border-bottom:1px solid var(--line); padding:7px 8px; vertical-align:top; }
+  td.num, th.num { text-align:right; font-family:ui-monospace,Menlo,monospace; }
+  .neg { color:var(--red); } .pos { color:var(--green); }
+  .bar-row { display:flex; align-items:center; gap:10px; margin:9px 0; font-family:ui-sans-serif,system-ui,sans-serif; font-size:14px; }
+  .bar-row .bl { width:150px; flex:none; }
+  .bar-track { flex:1; background:#eeeadd; border-radius:4px; height:18px; overflow:hidden; }
+  .bar-fill { height:100%; background:var(--purple); border-radius:4px; }
+  .bar-fill.green { background:var(--green); } .bar-fill.red { background:var(--red); }
+  .bar-val { width:150px; text-align:right; font-family:ui-monospace,Menlo,monospace; flex:none; white-space:nowrap; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .note { font-size:13px; color:var(--muted); }
+  .method { font-size:14px; color:#3d3d4d; }
+  .method p { margin:8px 0; }
+  footer { border-top:3px solid var(--ink); margin-top:36px; padding-top:14px; font-size:13px; color:var(--muted); }
+  .attr { font-size:12px; color:var(--muted); margin-top:6px; }
+  .controls { display:flex; flex-wrap:wrap; gap:12px; align-items:end; font-family:ui-sans-serif,system-ui,sans-serif; }
+  .controls label { display:block; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-bottom:4px; }
+  .controls select { font-size:15px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  .results { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin-top:16px; }
+  .res { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:12px 12px 10px; }
+  .res .v { font-size:24px; font-weight:700; font-family:ui-monospace,Menlo,monospace; }
+  .res .v.neg { color:var(--red); } .res .v.pos { color:var(--green); }
+  .res .l { font-size:11px; color:var(--muted); margin-top:2px; line-height:1.35; }
+  .verdict { font-size:16px; margin-top:14px; font-family:ui-sans-serif,system-ui,sans-serif; }
+  .verdict b.neg { color:var(--red); } .verdict b.pos { color:var(--green); }
+  td.cell-ev { font-family:ui-monospace,Menlo,monospace; text-align:right; font-weight:700; }
+  td.cell-ev .small { display:block; font-weight:400; font-size:11px; color:var(--muted); }
+  @media (max-width:760px){ .kpis,.results{grid-template-columns:repeat(2,1fr);} .two{grid-template-columns:1fr;} h1{font-size:32px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">CoinGecko × Superteam &middot; Long Tail Hackathon &middot; Trading &amp; Financial Markets</div>
+  <h1>Solana Fresh-Pool Backtester: what actually happens if you buy the launch</h1>
+  <p class="dek">Every minute, new tokens launch on Solana. This tool buys them — on paper, with real CoinGecko price history, real fees and real slippage — and reports what the trade would have made or lost. Dead pools are included, so the numbers are honest.</p>
+  <div class="dateline" id="dateline"></div>
+</header>
+
+<div class="findings"><h2>What the numbers say</h2><ol id="findings"></ol></div>
+
+<div class="kpis" id="kpis"></div>
+
+<section>
+  <h2><span class="num">01</span> &nbsp;The backtester — try a rule yourself</h2>
+  <p class="sub">Pick a rule. The dashboard re-runs it live against every cohort-1 pool in the frozen dataset (75 pools observed for ~26 minutes — round-2-only pools are excluded because almost none of their trades could ever exit), with the same code that computed the tables below — fees (0.3% per side + $0.20) and constant-product slippage included. "To last trade" holds each pool until its last observed price; most fresh pools stop trading within minutes, so a 15-minute hold usually ends at the last trade, a few minutes in.</p>
+  <div class="card">
+    <div class="controls">
+      <div><label>Trade size</label><select id="ctl-size"><option value="25">$25</option><option value="100" selected>$100</option><option value="500">$500</option></select></div>
+      <div><label>Buy at</label><select id="ctl-entry"><option value="discovery" selected>Discovery (when we first saw it)</option><option value="launch">Launch (first candle)</option></select></div>
+      <div><label>Only pools with</label><select id="ctl-filter"><option value="any" selected>Any liquidity / FDV</option><option value="r1k">Liquidity ≥ $1,000</option><option value="r5k">Liquidity ≥ $5,000</option><option value="fdv50k">FDV ≤ $50,000</option><option value="fdv100k">FDV ≤ $100,000</option></select></div>
+      <div><label>Hold for</label><select id="ctl-hold"><option value="5">5 minutes</option><option value="15" selected>15 minutes</option><option value="30">30 minutes</option><option value="0">To last observed trade</option></select></div>
+      <div><label>Stop-loss</label><select id="ctl-stop"><option value="0" selected>None</option><option value="25">Sell at −25%</option><option value="50">Sell at −50%</option></select></div>
+    </div>
+    <div class="results" id="liveResults"></div>
+    <p class="verdict" id="verdict"></p>
+    <p class="note" style="margin-top:10px">Slippage is modelled on the pool's reserve at discovery (exit reserve = round-2 reserve when known). Stops are checked on 1-minute candle closes only. Dead pools count as −100%. Trades with no price after entry are marked at their entry price (they lose only slippage + fees) and counted as "no exit observed" — never hidden.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">02</span> &nbsp;The rule grid — every simple rule, side by side</h2>
+  <p class="sub">Expected value per $100 staked, $100 trades, bought at discovery, no stop-loss. Green means the rule made money on average; red means it lost. The filter is the only thing that saves a rule from the dead-pool tax.</p>
+  <div class="card"><h3>Expected value per $100 — filter (rows) × hold (columns)</h3><div id="gridTable"></div></div>
+  <div class="card"><h3>Do stop-losses help? — 15-minute hold, $100, any pool</h3><div id="stopTable"></div></div>
+</section>
+
+<section>
+  <h2><span class="num">03</span> &nbsp;The graveyard and the lucky few</h2>
+  <p class="sub">The same 15-minute, $100, discovery rule, pool by pool. The worst trades are not bad luck — they are the normal outcome. The best trades are the exception the timeline remembers.</p>
+  <div class="two">
+    <div class="card"><h3>Best 15-minute trades — the lucky few</h3><div id="bestTrades"></div></div>
+    <div class="card"><h3>Worst 15-minute trades — the normal outcome</h3><div id="worstTrades"></div></div>
+  </div>
+  <div class="card"><h3>Pool explorer — largest fresh pools by 24h volume, 15-minute return each</h3><div id="explorer"></div></div>
+</section>
+
+<section>
+  <h2><span class="num">04</span> &nbsp;LP planner — providing liquidity instead of buying</h2>
+  <p class="sub">Same pools, other side of the trade: put $100 into the pool at discovery and hold. Fee income is your share of the pool's trading volume (0.25% of volume, pro-rata); impermanent loss is the CPMM formula on the price move. pump.fun bonding-curve pools are excluded — they are not constant-product pools, so the LP math does not apply to them.</p>
+  <div class="card"><h3>Median LP outcome per $100 — venue (rows) × hold (columns)</h3><div id="lpTable"></div></div>
+  <p class="note">Median fee income and median impermanent loss are shown per cell. A venue "wins" only when fee income beats the loss — on fresh pools it almost never does, because the price only goes one way: down.</p>
+</section>
+
+<section>
+  <h2><span class="num">05</span> &nbsp;What "making it" looks like — and the market around it</h2>
+  <p class="sub">CoinGecko's trending Solana pools are the established end of the funnel. Compare their size with the fresh launches above. SOL's 30-day price is the backdrop for everything in this backtest.</p>
+  <div class="card"><h3>Trending Solana pools</h3><div id="trending"></div></div>
+  <div class="card"><h3>SOL / USD, last 30 days</h3><div id="solChart"></div><div class="note" id="solNote" style="margin-top:8px"></div></div>
+</section>
+
+<section>
+  <h2><span class="num">06</span> &nbsp;Method, limits, and how to reproduce</h2>
+  <div class="card method" id="method"></div>
+</section>
+
+<footer>
+  <div>Built December 2026 for the CoinGecko × Superteam Long Tail hackathon (Trading &amp; Financial Markets track). A static tool: all figures are computed from a frozen dataset captured live from the CoinGecko API on the date above; re-run <code>scripts/fetch.mjs</code> + <code>scripts/backtest.mjs</code> + <code>scripts/build.mjs</code> to refresh it.</div>
+  <div class="attr">Data: CoinGecko API. CoinGecko data is attributed wherever it is shown, per the CoinGecko attribution guide. Solana onchain data via CoinGecko's onchain endpoints (network: solana). No API keys are committed; the fetch uses the complimentary Analyst key via COINGECKO_API_KEY only.</div>
+</footer>
+</div>
+<script id="data" type="application/json">/*DATA_JSON*/</script>
+<script>
+/*BACKTEST_CORE*/
+</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const S = D.summary;
+const fmtUsd = v => v==null ? '—' : v>=1e9 ? '$'+(v/1e9).toFixed(2)+'B' : v>=1e6 ? '$'+(v/1e6).toFixed(1)+'M' : v>=1e3 ? '$'+(v/1e3).toFixed(1)+'K' : '$'+Math.round(v);
+const fmtPct = (v,d=1) => v==null ? '—' : (v>0?'+':'')+v.toFixed(d)+'%';
+const fmtEv = v => v==null ? '—' : v===0 ? '$0.00' : (v>0?'+$':'−$')+Math.abs(v).toFixed(2);
+const cls = v => v==null ? '' : v<0 ? 'neg' : 'pos';
+const esc = s => String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const dateStr = new Date(S.generated_at).toUTCString().slice(0,16) + ' UTC';
+const C1 = D.pools.filter(p => p.cohort === 1);
+const PATHS = C1.map(p => ({ closes:p.closes, vols:p.vols, ts:p.ts, t0:p.t0, discIdx:p.discIdx, reserve:p.reserve_usd, reserveExit:p.reserveExit, fdv:p.fdv_usd, dex:p.dex, dead:p.dead }));
+document.getElementById('dateline').innerHTML = 'Captured <b>'+dateStr+'</b> &nbsp;·&nbsp; '+S.cohort.pools_tracked+' fresh Solana pools backtested &nbsp;·&nbsp; '+S.window.gap_min+' min between rounds &nbsp;·&nbsp; Data: <b>CoinGecko API</b>';
+
+// ---- findings ----
+const C = S.cohort, R = S.rules;
+const findings = [];
+findings.push(`Buying every fresh launch and holding 15 minutes loses money: the plain rule returns <b>${fmtEv(R.default15.evPer100)}</b> per $100 staked, wins only <b>${R.default15.winPct}%</b> of the time, <b>${R.default15.deadPct}%</b> of the pools are already dead, and <b>${R.default15.noExitPct}%</b> of trades never even saw an exit price.`);
+if (R.best) findings.push(`The best simple rule in the whole grid still <b>loses ${fmtEv(R.best.evPer100).replace('−','')}</b> per $100 — ${esc(R.best.entry)} entry, ${esc(R.best.filter)} filter, ${R.best.holdMin===0?'to last trade':R.best.holdMin+'-minute hold'}${R.best.stop?`, ${R.best.stop}% stop`:''} — and the worst rule loses <b>${fmtEv(R.worst.evPer100).replace('−','')}</b> per $100. No filter, size or stop in the grid turns the launch game profitable on average.`);
+findings.push(`Slippage is the silent killer, not just rugs: a $100 buy into a pool with $1,000 of liquidity moves its own entry price by ~10% before fees. At $500 the trade is mostly buying itself.`);
+const lp15 = D.lpAll.find(r=>r.holdMin===15);
+findings.push(`Providing liquidity is no better than buying: the median LP makes money on no venue and no hold in section 04 — fee income on minutes-old pools (median ${fmtEv(lp15 ? lp15.medianFeeUsd : null)} per $100 over 15 minutes) cannot cover impermanent loss when the price only falls.`);
+findings.push(`The survivors are a different species: trending Solana pools carry a median ${fmtUsd(S.trending.median_fdv_usd)} fully-diluted value versus ${fmtUsd(C.median_fdv_usd)} for fresh launches — and SOL itself is <b>${fmtPct(S.sol.change_30d_pct)}</b> over 30 days.`);
+document.getElementById('findings').innerHTML = findings.map(f=>'<li>'+f+'</li>').join('');
+
+// ---- KPIs ----
+const kpis = [
+  [C.pools_tracked, 'fresh pools backtested'],
+  [C.dead_pct+'%', 'already dead', C.dead_pct>20?'neg':'pos'],
+  [fmtEv(R.default15.evPer100), 'EV per $100, plain 15-min rule', cls(R.default15.evPer100)],
+  [R.default15.winPct+'%', 'win rate, plain 15-min rule'],
+  [fmtEv(R.best ? R.best.evPer100 : null), 'EV per $100, best rule in grid', cls(R.best ? R.best.evPer100 : null)],
+  [fmtPct(S.sol.change_30d_pct), 'SOL, last 30 days', cls(S.sol.change_30d_pct)],
+];
+document.getElementById('kpis').innerHTML = kpis.map(k=>'<div class="kpi"><div class="v '+(k[2]||'')+'">'+k[0]+'</div><div class="l">'+k[1]+'</div></div>').join('');
+
+// ---- live backtester ----
+function readOpts() {
+  return {
+    size: +document.getElementById('ctl-size').value,
+    entry: document.getElementById('ctl-entry').value,
+    filter: document.getElementById('ctl-filter').value,
+    holdMin: +document.getElementById('ctl-hold').value,
+    stop: +document.getElementById('ctl-stop').value,
+  };
+}
+function renderLive() {
+  const o = readOpts();
+  const r = aggregatePaths(PATHS, o);
+  const cells = [
+    [fmtEv(r.evPer100), 'expected value per $100 staked', cls(r.evPer100)],
+    [r.winPct==null?'—':r.winPct+'%', 'trades that made money'],
+    [fmtPct(r.medianRetPct), 'median trade return', cls(r.medianRetPct)],
+    [fmtPct(r.worstRetPct), 'worst single trade', 'neg'],
+    [r.deadPct==null?'—':r.deadPct+'%', 'of pools already dead'],
+    [r.n, 'pools in this rule ('+r.skipped+' filtered out)'],
+  ];
+  document.getElementById('liveResults').innerHTML = cells.map(c=>'<div class="res"><div class="v '+(c[2]||'')+'">'+c[0]+'</div><div class="l">'+c[1]+'</div></div>').join('');
+  const v = document.getElementById('verdict');
+  if (r.evPer100 == null) { v.textContent = 'No pools pass this filter.'; return; }
+  const holdTxt = o.holdMin===0 ? 'to the last observed trade' : o.holdMin+' minutes';
+  v.innerHTML = `A $${o.size} trade, bought ${o.entry==='launch'?'at launch':'at discovery'}, held ${holdTxt}${o.stop?` with a −${o.stop}% stop`:''}: on average you ${r.evPer100>=0?'make':'lose'} <b class="${cls(r.evPer100)}">${fmtEv(r.evPer100).replace('−','')}</b> per $100 staked, across ${r.n} pools. Median realized hold: ${r.medianExitElapsedMin} min. ${r.noExitPct}% of trades never saw an exit price (marked at entry).`;
+}
+['ctl-size','ctl-entry','ctl-filter','ctl-hold','ctl-stop'].forEach(id=>document.getElementById(id).addEventListener('change', renderLive));
+renderLive();
+
+// ---- rule grid ($100, discovery, no stop) ----
+const FILTER_LABELS = { any:'Any pool', r1k:'Liquidity ≥ $1k', r5k:'Liquidity ≥ $5k', fdv50k:'FDV ≤ $50k', fdv100k:'FDV ≤ $100k' };
+const HOLDS = [5, 15, 30, 0];
+const gridCell = (filter, holdMin) => D.grid.find(c=>c.size===100 && c.entry==='discovery' && c.filter===filter && c.holdMin===holdMin && c.stop===0);
+document.getElementById('gridTable').innerHTML = '<table><tr><th>Filter \\ hold</th>' + HOLDS.map(h=>'<th class="num">'+(h===0?'To last':''+h+' min')+'</th>').join('') + '</tr>' +
+  Object.keys(FILTER_LABELS).map(f=>'<tr><td>'+FILTER_LABELS[f]+'</td>' + HOLDS.map(h=>{
+    const c = gridCell(f, h);
+    if (!c || c.evPer100==null) return '<td class="num">—</td>';
+    return `<td class="cell-ev ${cls(c.evPer100)}">${fmtEv(c.evPer100)}<span class="small">${c.winPct}% win · n=${c.n}</span></td>`;
+  }).join('') + '</tr>').join('') + '</table>' +
+  '<p class="note" style="margin-top:8px">Each cell is the expected value per $100 staked. "To last" holds each pool until its last observed trade (pools are minutes old, so this is a ~26-minute window at most, and usually much less — see the median realized hold in section 01).</p>';
+
+// ---- stop-loss comparison ----
+const stopCell = (holdMin, stop) => D.grid.find(c=>c.size===100 && c.entry==='discovery' && c.filter==='any' && c.holdMin===holdMin && c.stop===stop);
+document.getElementById('stopTable').innerHTML = '<table><tr><th>Hold \\ stop</th><th class="num">No stop</th><th class="num">−25% stop</th><th class="num">−50% stop</th></tr>' +
+  HOLDS.map(h=>'<tr><td>'+(h===0?'To last':h+' min')+'</td>' + [0,25,50].map(s=>{
+    const c = stopCell(h, s);
+    if (!c || c.evPer100==null) return '<td class="num">—</td>';
+    return `<td class="cell-ev ${cls(c.evPer100)}">${fmtEv(c.evPer100)}<span class="small">median ${fmtPct(c.medianRetPct)} · worst ${fmtPct(c.worstRetPct)}</span></td>`;
+  }).join('') + '</tr>').join('') + '</table>';
+
+// ---- best / worst trades (15-min, $100, discovery, any) — cohort 1 only ----
+function trade15(p, i) {
+  const r = simulateTrade(PATHS[i], { size:100, entry:'discovery', filter:'any', holdMin:15, stop:0 });
+  return { p, ret: r.skipped ? null : r.retPct, dead: r.dead };
+}
+const t15 = C1.map((p,i)=>trade15(p,i)).filter(t=>t.ret!=null);
+const sorted15 = [...t15].sort((a,b)=>a.ret-b.ret);
+const tradeRow = t => `<tr><td>${esc(t.p.name)}</td><td>${esc(t.p.dex)}</td><td class="num">${fmtUsd(t.p.reserve_usd)}</td><td class="num">${fmtUsd(t.p.fdv_usd)}</td><td class="num">${t.p.candles}</td><td class="num ${cls(t.ret)}">${fmtPct(t.ret)}</td></tr>`;
+const thead = '<tr><th>Pool</th><th>Venue</th><th class="num">Liquidity</th><th class="num">FDV</th><th class="num">Candles</th><th class="num">15-min return</th></tr>';
+document.getElementById('bestTrades').innerHTML = '<table>'+thead + sorted15.slice(-5).reverse().map(tradeRow).join('') + '</table>';
+document.getElementById('worstTrades').innerHTML = '<table>'+thead + sorted15.slice(0,5).map(tradeRow).join('') + '</table>';
+
+// ---- explorer ----
+document.getElementById('explorer').innerHTML = '<table><tr><th>Pool</th><th>Venue</th><th class="num">Age at discovery</th><th class="num">Liquidity</th><th class="num">FDV</th><th class="num">Vol 24h</th><th class="num">15-min return</th></tr>' +
+  D.explorer.map(e=>`<tr><td>${esc(e.name)}${e.dead?' (dead)':''}</td><td>${esc(e.dex)}</td><td class="num">${e.age_at_discovery_min}m</td><td class="num">${fmtUsd(e.reserve_usd)}</td><td class="num">${fmtUsd(e.fdv_usd)}</td><td class="num">${fmtUsd(e.volume_h24_usd)}</td><td class="num ${cls(e.ret15_pct)}">${fmtPct(e.ret15_pct)}</td></tr>`).join('') + '</table>';
+
+// ---- LP planner ----
+const LP_HOLDS = [5, 15, 30, 0];
+const lpVenues = [...new Set(D.lpTable.map(r=>r.dex))];
+const lpCell = (dex, holdMin) => D.lpTable.find(r=>r.dex===dex && r.holdMin===holdMin);
+document.getElementById('lpTable').innerHTML = '<table><tr><th>Venue \\ hold</th>' + LP_HOLDS.map(h=>'<th class="num">'+(h===0?'To last':h+' min')+'</th>').join('') + '</tr>' +
+  lpVenues.map(dex=>'<tr><td>'+esc(dex)+' ('+(D.lpTable.find(r=>r.dex===dex)?.pools??0)+' pools)</td>' + LP_HOLDS.map(h=>{
+    const c = lpCell(dex, h);
+    if (!c || c.medianRetPct==null) return '<td class="num">—</td>';
+    return `<td class="cell-ev ${cls(c.medianRetPct)}">${fmtPct(c.medianRetPct)}<span class="small">fees ${fmtEv(c.medianFeeUsd)} · IL ${fmtPct(c.medianIlPct)} · ${c.winPct}% win</span></td>`;
+  }).join('') + '</tr>').join('') +
+  '<tr><td><b>All CPMM venues</b></td>' + LP_HOLDS.map(h=>{
+    const c = D.lpAll.find(r=>r.holdMin===h);
+    if (!c || c.medianRetPct==null) return '<td class="num">—</td>';
+    return `<td class="cell-ev ${cls(c.medianRetPct)}"><b>${fmtPct(c.medianRetPct)}</b><span class="small">fees ${fmtEv(c.medianFeeUsd)} · IL ${fmtPct(c.medianIlPct)} · ${c.winPct}% win</span></td>`;
+  }).join('') + '</tr></table>' +
+  '<p class="note" style="margin-top:8px">Cells show the median LP return per $100 staked; the small print splits it into fee income and impermanent loss. LP size $100, entered at discovery. pump.fun bonding-curve pools are excluded (not CPMM).</p>';
+
+// ---- trending ----
+document.getElementById('trending').innerHTML = '<table><tr><th>Pool</th><th>Venue</th><th class="num">FDV</th><th class="num">Liquidity</th><th class="num">Vol 24h</th><th class="num">Change 24h</th><th class="num">Traders</th></tr>' +
+  D.trending.slice(0,12).map(t=>`<tr><td>${esc(t.name)}</td><td>${esc(t.dex)}</td><td class="num">${fmtUsd(t.fdv_usd)}</td><td class="num">${fmtUsd(t.reserve_usd)}</td><td class="num">${fmtUsd(t.volume_h24_usd)}</td><td class="num ${cls(t.change_h24_pct)}">${fmtPct(t.change_h24_pct)}</td><td class="num">${t.traders_h24}</td></tr>`).join('') + '</table>' +
+  `<p class="note" style="margin-top:8px">Median trending pool: FDV ${fmtUsd(S.trending.median_fdv_usd)} · liquidity ${fmtUsd(S.trending.median_reserve_usd)} · 24h volume ${fmtUsd(S.trending.median_volume_h24_usd)} · 24h change ${fmtPct(S.trending.median_change_h24_pct)}. Fresh launches (median FDV ${fmtUsd(C.median_fdv_usd)}) are three orders of magnitude smaller.</p>`;
+
+// ---- SOL chart (SVG) ----
+(function(){
+  const pts = S.sol.chart; const el = document.getElementById('solChart');
+  if (!pts || pts.length < 2) { el.innerHTML = '<p class="note">Chart data unavailable.</p>'; return; }
+  const W=980,H=240,P=28, vs = pts.map(p=>p.v), mn=Math.min(...vs), mx=Math.max(...vs);
+  const x = i => P + i*(W-2*P)/(pts.length-1), y = v => H-P - (v-mn)/(mx-mn)*(H-2*P);
+  const line = pts.map((p,i)=> (i?'L':'M')+x(i).toFixed(1)+','+y(p.v).toFixed(1)).join(' ');
+  const first = new Date(pts[0].t), last = new Date(pts[pts.length-1].t);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto"><line x1="${P}" y1="${H-P}" x2="${W-P}" y2="${H-P}" stroke="#e6e2d9"/><text x="${P}" y="${H-6}" font-size="11" fill="#5b5b6b">${first.toISOString().slice(0,10)}</text><text x="${W-P}" y="${H-6}" font-size="11" fill="#5b5b6b" text-anchor="end">${last.toISOString().slice(0,10)}</text><text x="${P}" y="14" font-size="11" fill="#5b5b6b">High ${fmtUsd(mx)}</text><text x="${W-P}" y="14" font-size="11" fill="#5b5b6b" text-anchor="end">Low ${fmtUsd(mn)}</text><path d="${line}" fill="none" stroke="#7c3aed" stroke-width="2"/></svg>`;
+  document.getElementById('solNote').textContent = `SOL: ${fmtPct(S.sol.change_30d_pct)} over 30 days, ${fmtPct(S.sol.drawdown_from_30d_peak_pct)} from its 30-day peak. Price now ${fmtUsd(S.sol.price_now_usd)}. Data: CoinGecko API.`;
+})();
+
+// ---- method ----
+document.getElementById('method').innerHTML = `
+<p><b>Data.</b> Two sampling rounds ~${S.window.gap_min} minutes apart on ${new Date(S.generated_at).toISOString().slice(0,10)}, via the CoinGecko API v3 with the complimentary Analyst key: <code>/onchain/networks/solana/new_pools</code> (pages 1–4, 20 pools each), <code>trending_pools</code>, per-pool minute OHLCV from launch, and a round-2 single-pool snapshot for every round-1 pool. The frozen dataset is in <code>data/dataset.json</code>; every figure on this page is computed from it by <code>scripts/backtest.mjs</code> — nothing is hand-written.</p>
+<p><b>Trade model.</b> ${esc(S.data_notes)}</p>
+<p><b>Definitions.</b> A pool is "dead" when it has no OHLCV, fewer than 2 candles, a last close at or below zero, or a round-2 reserve under $100 with zero volume. Dead pools count as −100% in every rule — this is the whole point: a backtest that drops dead pools would lie about the launch game. "Discovery" is when the fetch first saw the pool; "launch" is its first OHLCV candle.</p>
+<p><b>Limits (read before trusting the numbers).</b> The observation window is minutes, not days: round-1 pools are at most ~${S.window.gap_min} minutes older at round 2 than at round 1, and 24-hour outcomes are not measured here. CoinGecko's OHLCV is trade-based, not wall-clock — it only has a candle for a minute in which the pool traded — so the median pool has ${C.median_candles} candles spanning ${C.median_span_min} minutes: most fresh pools stop trading within minutes of launch, and exits are found by timestamp (first candle at/after entry + hold), not by candle count. Trades with no price after entry are marked at their entry price and counted, never hidden. Only round-1 pools (${C.cohort1} of ${C.pools_tracked}) are in the rule grid and LP table, because round-2-only pools were discovered minutes before their OHLCV was fetched and almost none of their trades could ever exit. Reserves are observed at discovery and at round 2, not every candle, so slippage uses those two points. OHLCV is minute closes; intra-minute moves are invisible, so stop-losses trigger late by up to a minute. The free tier cannot do any of this (no OHLCV, no single-pool endpoints) — the Analyst key is what makes the price paths exist.</p>
+<p><b>How CoinGecko API is used.</b> CoinGecko data is the core of the product: onchain pool creation, liquidity, volume and minute price history for the backtest; trending pools for the "what making it looks like" baseline; SOL market-chart history for context.</p>
+<p><b>How Solana is used.</b> The entire study is Solana onchain data: pools on Solana DEXs (pump.fun, PumpSwap, Meteora, Raydium, Orca), Solana ecosystem context, and SOL market data. No wallet connection is required to use the tool.</p>`;
+</script>
+</body>
+</html>

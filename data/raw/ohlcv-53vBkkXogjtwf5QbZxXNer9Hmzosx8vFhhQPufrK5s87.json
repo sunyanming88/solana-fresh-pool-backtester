@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:45.545Z",
+  "address": "53vBkkXogjtwf5QbZxXNer9Hmzosx8vFhhQPufrK5s87",
+  "response": {
+    "data": {
+      "id": "9006591b-d9ff-442e-b173-5e2242ebe30d",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819580,
+            0.000049480842509927445,
+            0.00006229590050994149,
+            0.000049480842509927445,
+            0.00006229590050994149,
+            0.009468442415626199
+          ],
+          [
+            1796819340,
+            0.000039029820192779866,
+            0.000049480842509927445,
+            0.000039029820192779866,
+            0.000049480842509927445,
+            0.16242708690317698
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "SAMSUNG FROSTBOT",
+        "symbol": "Frostbot",
+        "coingecko_coin_id": null,
+        "address": "7aH5pXmuReZ9dymSmJT586rNLyzpciRnWkrEZqKpmoon"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

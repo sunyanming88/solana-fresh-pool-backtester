@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:01:57.933Z",
+  "address": "CAFvmbv6kzAjMKf9kQ63e5H131XRni3Tx83Xok2Nd92h",
+  "response": {
+    "data": {
+      "id": "738abda8-0ca0-4a42-954b-2a14433a0519",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820900,
+            0.0000012405062918175823,
+            0.0000014403195355256841,
+            0.0000012405062918175823,
+            0.0000013354685371838253,
+            187.94402277738007
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "PUMPSCHARO",
+        "symbol": "PUMPSCHARO",
+        "coingecko_coin_id": null,
+        "address": "8UVzn4R6iyjZ5J1jnkhXcH3ugrXvfaV5eXj18ypupump"
+      },
+      "quote": {
+        "name": "Pumpball",
+        "symbol": "Pumpball",
+        "coingecko_coin_id": null,
+        "address": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy"
+      }
+    }
+  }
+}

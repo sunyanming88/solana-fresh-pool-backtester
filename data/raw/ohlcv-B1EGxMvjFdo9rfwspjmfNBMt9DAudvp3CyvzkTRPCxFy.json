@@ -1,0 +1,52 @@
+{
+  "fetched_at": "2026-12-09T13:02:02.176Z",
+  "address": "B1EGxMvjFdo9rfwspjmfNBMt9DAudvp3CyvzkTRPCxFy",
+  "response": {
+    "data": {
+      "id": "daf04d9b-3355-4b35-98cf-5c0923073b58",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821200,
+            1.410630712950564e-7,
+            1.410630712950564e-7,
+            1.39603896880908e-7,
+            1.39603896880908e-7,
+            0.8145512707226129
+          ],
+          [
+            1796820960,
+            1.4145776611208538e-7,
+            1.4145776611208538e-7,
+            1.410630712950564e-7,
+            1.410630712950564e-7,
+            0.48223030685766993
+          ],
+          [
+            1796820900,
+            0.0000017743775167567327,
+            0.0000061426592399929595,
+            1.4145776611208538e-7,
+            1.4145776611208538e-7,
+            803.3342879783925
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "La Misery",
+        "symbol": "LaMisery",
+        "coingecko_coin_id": null,
+        "address": "2jUa3UE3dSiNLdULw1jRkGHtwwCoUUpnCmmahiUNpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

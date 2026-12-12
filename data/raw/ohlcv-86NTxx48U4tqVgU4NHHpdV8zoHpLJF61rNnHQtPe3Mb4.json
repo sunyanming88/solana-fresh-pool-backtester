@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:00:52.048Z",
+  "address": "86NTxx48U4tqVgU4NHHpdV8zoHpLJF61rNnHQtPe3Mb4",
+  "response": {
+    "data": {
+      "id": "b5f5bcf9-ab3b-4710-b554-cb516bad824e",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821080,
+            0.000001770131588120591,
+            0.0000017712953464177394,
+            0.000001770131588120591,
+            0.0000017712953464177394,
+            21.19084005119878
+          ],
+          [
+            1796821020,
+            0.000002129959497456619,
+            0.000003086940803450758,
+            0.00000173689147930444,
+            0.000001770131588120591,
+            1693.4306055779264
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Quant Protocol",
+        "symbol": "QUANT",
+        "coingecko_coin_id": null,
+        "address": "Mb25SbZNUjqq9ZRPmBrihQBGwk38J3gx4idgpDGpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

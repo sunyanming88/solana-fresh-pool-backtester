@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T12:59:24.466Z",
+  "address": "Ds6F5m89N64i4sAwzAffvgtv3ZutiGswWCLGfAAdZUsq",
+  "response": {
+    "data": {
+      "id": "ae1e31b8-b696-4714-aee1-25488e486a89",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            0.0000018529247768344022,
+            0.000002157365219367027,
+            0.0000017841283175518747,
+            0.0000017841283175518747,
+            489.2680276196545
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Twitch Shouts",
+        "symbol": "SHOUTS",
+        "coingecko_coin_id": null,
+        "address": "4te76vPXa5RG43mrnKcYGgcVzX9YWd4CMS6SipLwpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

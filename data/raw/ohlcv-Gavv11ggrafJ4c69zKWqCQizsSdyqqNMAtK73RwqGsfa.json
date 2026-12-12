@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:27.293Z",
+  "address": "Gavv11ggrafJ4c69zKWqCQizsSdyqqNMAtK73RwqGsfa",
+  "response": {
+    "data": {
+      "id": "c8f9b468-97b2-4d17-96ba-e9358841093c",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819580,
+            0.0000019178941598373797,
+            0.0000019178941598373797,
+            0.0000019147161294085325,
+            0.0000019147161294085325,
+            0.0047138452395355445
+          ],
+          [
+            1796819400,
+            0.00001378414419620688,
+            0.00001378414419620688,
+            0.0000019178941598373797,
+            0.0000019178941598373797,
+            0.7518594732059999
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Quantum Resistant Ledger",
+        "symbol": "QRL",
+        "coingecko_coin_id": null,
+        "address": "ANdNCFMVgaqbb71fXX8ik7rAq7kpRp7rHe1umytCiHoN"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

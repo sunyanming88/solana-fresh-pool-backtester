@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:49.381Z",
+  "address": "E5hu8m56QGQpw922rV28zKRYnFq3Jyd2dKkmTHgXarWF",
+  "response": {
+    "data": {
+      "id": "ae51a050-20f9-4522-ba1c-6ca89c2c7cc9",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            2.351615871702944e-7,
+            0.0000013989892002394457,
+            1.866058632843085e-7,
+            1.866058632843085e-7,
+            90.26547006089169
+          ],
+          [
+            1796820900,
+            0.0000017347161398051869,
+            0.0000017383176515305246,
+            1.643755204269862e-7,
+            2.351615871702944e-7,
+            135.38025390578207
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "ISEEYOU",
+        "symbol": "ICU!",
+        "coingecko_coin_id": null,
+        "address": "5tLRYs2wQrKXdNLYYv1ww4y6krgz7wuT2bMX5Cdfpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

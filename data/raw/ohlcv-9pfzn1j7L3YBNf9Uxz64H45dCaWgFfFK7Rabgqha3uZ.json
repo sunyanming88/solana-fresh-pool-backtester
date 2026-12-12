@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:58:54.781Z",
+  "address": "9pfzn1j7L3YBNf9Uxz64H45dCaWgFfFK7Rabgqha3uZ",
+  "response": {
+    "data": {
+      "id": "684b169b-6765-41a2-89ee-a0f425c1402d",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819520,
+            0.0000018561502863623344,
+            0.0000018561502863623344,
+            0.0000017496272119846539,
+            0.0000017496272119846539,
+            41.372129135345126
+          ],
+          [
+            1796819460,
+            0.000001827478392785967,
+            0.0000023124269227199294,
+            0.000001827478392785967,
+            0.0000018561502863623344,
+            919.1883849352255
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "cludfler",
+        "symbol": "cludfler",
+        "coingecko_coin_id": null,
+        "address": "ETCoEXs3RCZ9Ce5Q4X9i9PjdaE367v4BHBnKrfJFpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

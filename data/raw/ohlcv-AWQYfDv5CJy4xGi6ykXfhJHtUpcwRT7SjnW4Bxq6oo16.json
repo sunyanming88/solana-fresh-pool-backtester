@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T12:58:46.320Z",
+  "address": "AWQYfDv5CJy4xGi6ykXfhJHtUpcwRT7SjnW4Bxq6oo16",
+  "response": {
+    "data": {
+      "id": "ac3ce492-a860-496c-b7a3-345863e0df27",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819460,
+            0.0000017174563804433184,
+            0.00000883245857612673,
+            6.4765354081764e-7,
+            0.000001848011327560302,
+            209.7274682600702
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Claudia",
+        "symbol": "claudia",
+        "coingecko_coin_id": null,
+        "address": "9KsCRjR48ExKsCnLAZoFNbE5L6tN1nsRfhrEJxDnpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

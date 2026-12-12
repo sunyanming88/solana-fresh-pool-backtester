@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:00:46.336Z",
+  "address": "5wC6L31kj1r27PcBsUg6xUusGB9kR9z2RGuVXi1sK1dj",
+  "response": {
+    "data": {
+      "id": "a401b05e-603e-47e8-a356-8f7e64db2409",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821020,
+            0.0000019343572601904274,
+            0.0000033829927495288013,
+            0.0000017355475300076034,
+            0.0000017355475300076034,
+            1201.123763970738
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Clavicular Coin",
+        "symbol": "CLAVICULAR",
+        "coingecko_coin_id": null,
+        "address": "H9meWA8Tmm7Za98JY5PCjoKyBN3CCFyrjZNeDwZppump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-12-09T13:02:43.014Z",
+  "address": "HZF9SRFirEUaNuMZK9mF1tFd1hohPXvTr2qzdJ9moCtC",
+  "pool": {
+    "id": "solana_HZF9SRFirEUaNuMZK9mF1tFd1hohPXvTr2qzdJ9moCtC",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.00000338186451343102026181285035073381275828655864626975406331906861",
+      "base_token_price_native_currency": "0.0000000510945209098664",
+      "quote_token_price_usd": "49555.0167068410477790132481792024809286893213809337122364612649",
+      "quote_token_price_native_currency": "798.463325814239",
+      "base_token_price_quote_token": "0.00000000006399106792",
+      "quote_token_price_base_token": "15627180989.1862",
+      "address": "HZF9SRFirEUaNuMZK9mF1tFd1hohPXvTr2qzdJ9moCtC",
+      "name": "FOOCOIN / WBTC",
+      "pool_name": "FOOCOIN / WBTC",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:30:05Z",
+      "fdv_usd": "3381.864513",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "-9.643",
+        "h1": "-9.643",
+        "h6": "-9.643",
+        "h24": "-9.643"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 12,
+          "sells": 13,
+          "buyers": 11,
+          "sellers": 12,
+          "unique_traders": 12
+        },
+        "h1": {
+          "buys": 12,
+          "sells": 13,
+          "buyers": 11,
+          "sellers": 12,
+          "unique_traders": 12
+        },
+        "h6": {
+          "buys": 12,
+          "sells": 13,
+          "buyers": 11,
+          "sellers": 12,
+          "unique_traders": 12
+        },
+        "h24": {
+          "buys": 12,
+          "sells": 13,
+          "buyers": 11,
+          "sellers": 12,
+          "unique_traders": 12
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "1514.4543706648",
+        "h1": "1514.4543706648",
+        "h6": "1514.4543706648",
+        "h24": "1514.4543706648"
+      },
+      "reserve_in_usd": "2509.7722",
+      "locked_liquidity_percentage": null,
+      "launchpad_details": {
+        "graduation_percentage": 0,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_Av3fumAoYbHVM3ESCmnytTxepGFqVCUoM1v6UEiGpump",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pump-fun",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

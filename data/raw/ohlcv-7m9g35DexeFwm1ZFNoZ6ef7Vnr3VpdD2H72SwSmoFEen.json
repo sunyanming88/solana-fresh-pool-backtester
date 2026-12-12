@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:14.646Z",
+  "address": "7m9g35DexeFwm1ZFNoZ6ef7Vnr3VpdD2H72SwSmoFEen",
+  "response": {
+    "data": {
+      "id": "99c3fe7f-3aab-4e94-a974-65bdea5d9d6d",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819520,
+            0.000001716685060679934,
+            0.000001719059199534358,
+            0.000001716685060679934,
+            0.000001719059199534358,
+            6.052667701500426
+          ],
+          [
+            1796819400,
+            0.000001716685060679934,
+            0.000001716685060679934,
+            0.000001716685060679934,
+            0.000001716685060679934,
+            6.0443085515846215
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Big Titty Coin",
+        "symbol": "BTC",
+        "coingecko_coin_id": null,
+        "address": "yZQ7qQPxGkANLjqMnNSZxhTttcv7dezYL8s6odWMZBw"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

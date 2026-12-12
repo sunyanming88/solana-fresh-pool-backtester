@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:29.254Z",
+  "address": "AwRLjZX8gapPzGaHb6gfBye7FW5Bjn5PrFqgc2EEYybJ",
+  "response": {
+    "data": {
+      "id": "77baea72-ac9a-4006-bfe7-e41312752870",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            1.078687147220513e-9,
+            1.078687147220513e-9,
+            5.291465294305482e-10,
+            5.291465294305482e-10,
+            0.24101406590395097
+          ],
+          [
+            1796820900,
+            6.736454940926313e-10,
+            1.1045428436514173e-7,
+            6.736454940926313e-10,
+            1.078687147220513e-9,
+            101.84096959075792
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "The Hero Father",
+        "symbol": "JOSE",
+        "coingecko_coin_id": null,
+        "address": "H4Z5Y4xTJrmpxTgxQy5eyF8kcNgBxuRTyJ3kGBf7HroD"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

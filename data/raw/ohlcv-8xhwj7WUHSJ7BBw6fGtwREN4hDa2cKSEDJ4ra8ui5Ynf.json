@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:58:44.904Z",
+  "address": "8xhwj7WUHSJ7BBw6fGtwREN4hDa2cKSEDJ4ra8ui5Ynf",
+  "response": {
+    "data": {
+      "id": "93a93583-0193-4d78-96fd-cc1d82bd4c26",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819520,
+            0.000007802914025638165,
+            0.000007802914025638165,
+            0.000006742967733677814,
+            0.000006742967733677814,
+            0.42494411612409794
+          ],
+          [
+            1796819460,
+            0.0000017239100949884382,
+            0.000009690219356262757,
+            0.0000013092019306107056,
+            0.000007802914025638165,
+            254.5163275955333
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Wounded",
+        "symbol": "WOUND",
+        "coingecko_coin_id": null,
+        "address": "D4nYGKc4gaSK9tEkbst65Xf9CT5Uuuz6jMp4LRfopump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

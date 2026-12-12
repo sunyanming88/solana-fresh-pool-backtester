@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:58:50.508Z",
+  "address": "5c1yiC4BTvuF98qzjYZyusuHxUWvXVsDsuyuqaiZyyKJ",
+  "response": {
+    "data": {
+      "id": "ec394cda-fad5-4fcc-8539-e0fcba29b2af",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819520,
+            0.0000031796948842516144,
+            0.0000031796948842516144,
+            0.0000030722574611497173,
+            0.0000030722574611497173,
+            25.65014851949942
+          ],
+          [
+            1796819460,
+            0.0000034287196511037756,
+            0.0000034287196511037756,
+            0.0000031796948842516144,
+            0.0000031796948842516144,
+            385.6079365984692
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "cludfler",
+        "symbol": "cludfler",
+        "coingecko_coin_id": null,
+        "address": "6RsWLUYdhRgbSzLohWb3D1kmNpWUdCqyZQwSM3a6SQjP"
+      },
+      "quote": {
+        "name": "Cloudflare - Backpack Securities",
+        "symbol": "NET",
+        "coingecko_coin_id": null,
+        "address": "NETqruv6aqCknkyHpuMCBiBM3kxkhTEMPqhqNNUWFUe"
+      }
+    }
+  }
+}

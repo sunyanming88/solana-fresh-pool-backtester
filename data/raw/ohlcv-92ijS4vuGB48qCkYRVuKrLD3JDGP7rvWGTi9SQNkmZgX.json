@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:00:43.541Z",
+  "address": "92ijS4vuGB48qCkYRVuKrLD3JDGP7rvWGTi9SQNkmZgX",
+  "response": {
+    "data": {
+      "id": "cd771e79-c3b9-4660-80b5-310dd6a701a6",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821020,
+            0.000003131826796960959,
+            0.000003131826796960959,
+            0.000003131826796960959,
+            0.000003131826796960959,
+            59.77278267068088
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "DOG MODE",
+        "symbol": "DM",
+        "coingecko_coin_id": null,
+        "address": "DMqh7rJ1kBHgYaVY1KN92aeEkFiPtBawPZQLse7Zpump"
+      },
+      "quote": {
+        "name": "Tesla xStock",
+        "symbol": "TSLAx",
+        "coingecko_coin_id": "tesla-xstock",
+        "address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+      }
+    }
+  }
+}

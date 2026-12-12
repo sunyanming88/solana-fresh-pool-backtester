@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:01:22.236Z",
+  "address": "456n8WLG2HrSsA1sECT9m27TpsE1cSMSwMAWZkAxbpuP",
+  "response": {
+    "data": {
+      "id": "6e0e646a-bb62-4ecf-92ba-41c5ba68c340",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            0.0000031108560974253897,
+            0.0000031108560974253897,
+            0.0000031108560974253897,
+            0.0000031108560974253897,
+            0.006070693878193871
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Anonymous Baguette",
+        "symbol": "zeBaguette",
+        "coingecko_coin_id": null,
+        "address": "XtTdZwos3cgmCjF1EhdfwzxX3eQHfPi4mtCazkApump"
+      },
+      "quote": {
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "coingecko_coin_id": "omnibridge-bridged-zcash-solana",
+        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"
+      }
+    }
+  }
+}

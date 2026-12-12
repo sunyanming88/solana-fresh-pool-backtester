@@ -1,0 +1,4 @@
+# Secrets and local-only artefacts — never commit these.
+.env
+*.mp4
+*.webm

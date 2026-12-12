@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:01:10.787Z",
+  "address": "HwU1CjYmKZ4BxcoxbyAjJJ1YamjVjZVjodGYfFPgCABs",
+  "response": {
+    "data": {
+      "id": "97cbc1f7-50e1-4f95-97dd-77d95892cd58",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            0.000001759623525719166,
+            0.0000017791561030838691,
+            2.0091423212119127e-7,
+            0.0000011231206501690098,
+            486.3295530357075
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Megan Fox",
+        "symbol": "Fox",
+        "coingecko_coin_id": null,
+        "address": "9Z3Fr5FgEH4fuJZ9T8XwkrjbELgPBPZMMJBMDXk3pump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

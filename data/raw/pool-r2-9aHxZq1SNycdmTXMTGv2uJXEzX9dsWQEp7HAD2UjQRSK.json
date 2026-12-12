@@ -1,0 +1,105 @@
+{
+  "fetched_at": "2026-12-09T13:03:16.441Z",
+  "address": "9aHxZq1SNycdmTXMTGv2uJXEzX9dsWQEp7HAD2UjQRSK",
+  "pool": {
+    "id": "solana_9aHxZq1SNycdmTXMTGv2uJXEzX9dsWQEp7HAD2UjQRSK",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.00114933505755122009559991824122555198673590490128349188833561984",
+      "base_token_price_native_currency": "0.0",
+      "quote_token_price_usd": "61.149477809745647447451222128314836375915252862",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.0",
+      "quote_token_price_base_token": null,
+      "address": "9aHxZq1SNycdmTXMTGv2uJXEzX9dsWQEp7HAD2UjQRSK",
+      "name": "NOAF / SOL",
+      "pool_name": "NOAF / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:29:05Z",
+      "fdv_usd": "1148279.74452515",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "0",
+        "h1": "0",
+        "h6": "0",
+        "h24": "0"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "h1": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0,
+          "unique_traders": 1
+        },
+        "h6": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0,
+          "unique_traders": 1
+        },
+        "h24": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0,
+          "unique_traders": 1
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "0.0",
+        "h1": "0.0005503453003",
+        "h6": "0.0005503453003",
+        "h24": "0.0005503453003"
+      },
+      "reserve_in_usd": "0.6131",
+      "locked_liquidity_percentage": "0.0"
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "meteora-damm-v2",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

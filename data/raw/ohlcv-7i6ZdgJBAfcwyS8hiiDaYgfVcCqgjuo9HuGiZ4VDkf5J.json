@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:00:33.263Z",
+  "address": "7i6ZdgJBAfcwyS8hiiDaYgfVcCqgjuo9HuGiZ4VDkf5J",
+  "response": {
+    "data": {
+      "id": "7cec20ca-3fe9-4a78-acec-a2803939bcfe",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819280,
+            0.3009979532304877,
+            0.3009979532304877,
+            0.30090715471371765,
+            0.30090715471371765,
+            120.37690507623196
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "JYPAXpp",
+        "symbol": "JYPA",
+        "coingecko_coin_id": null,
+        "address": "BH8xWUQJnLm9t85kY4nPMjrPGr5FMpRLxZ8Qt9qR6HQY"
+      },
+      "quote": {
+        "name": "USDT",
+        "symbol": "USDT",
+        "coingecko_coin_id": "tether",
+        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:01:47.775Z",
+  "address": "Bobj1P4hVEM5pJGiTaeT6ycLsVP9Gr4NgQdbhAZG5kv",
+  "response": {
+    "data": {
+      "id": "39258313-dbf4-4023-b056-bb3ad3954bc1",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820900,
+            1.5477549207531747e-10,
+            1.5477549207531747e-10,
+            1.5477549207531747e-10,
+            1.5477549207531747e-10,
+            0.0308006635914762
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "AYAYI",
+        "symbol": "AYAYI",
+        "coingecko_coin_id": null,
+        "address": "ATcvue5mqeoAzQhZpb6qXRRSqSMnqaeRyFJ2JdmYHfwp"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

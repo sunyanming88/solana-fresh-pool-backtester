@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:00:01.558Z",
+  "address": "ho5PuZaXWkHmUAj6FFhC8YG5FuBeJg5e75KMvnRF7Uh",
+  "response": {
+    "data": {
+      "id": "b816f430-4816-4bc3-bece-1d8a4c55bf04",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            0.000003267427581180527,
+            0.000003267427581180527,
+            0.0000031311424921167423,
+            0.0000031311424921167423,
+            27.068611135758893
+          ],
+          [
+            1796819340,
+            0.0000032142229884195664,
+            0.0000033577682446670777,
+            0.0000032142229884195664,
+            0.000003267427581180527,
+            270.2278175356772
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "adam black",
+        "symbol": "black",
+        "coingecko_coin_id": null,
+        "address": "9SUpMriQ2aSiWvpCTdtsnsVrtGcLXS3jRvhwb7EVCQ8U"
+      },
+      "quote": {
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "coingecko_coin_id": "wrapped-btc-wormhole",
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+      }
+    }
+  }
+}

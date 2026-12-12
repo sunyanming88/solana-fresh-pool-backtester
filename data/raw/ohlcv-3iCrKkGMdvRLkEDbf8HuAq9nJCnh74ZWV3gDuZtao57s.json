@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T12:59:30.101Z",
+  "address": "3iCrKkGMdvRLkEDbf8HuAq9nJCnh74ZWV3gDuZtao57s",
+  "response": {
+    "data": {
+      "id": "1cba46e5-37fa-4e57-8d12-feeea1f3c51f",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            0.0000017666392256363033,
+            0.0000017686816896307357,
+            0.0000017666392256363033,
+            0.0000017686816896307357,
+            122.36772071230591
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Barrick Mining",
+        "symbol": "BARRICK",
+        "coingecko_coin_id": null,
+        "address": "ELad8h6EFDJB4BvB2JBTrwAMTRTmBL7piE9DAvTepump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

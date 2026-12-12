@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:07.977Z",
+  "address": "D4e9ZZNfjdFG3mkcHrVY8jwsat7FsQB6CmFfKUA3Y49z",
+  "response": {
+    "data": {
+      "id": "5bd358a6-8946-410e-a4f5-9fb81b0dfdb0",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821020,
+            3.4935831148614245e-7,
+            3.96168237927731e-7,
+            5.836686442431887e-9,
+            5.836686442431887e-9,
+            84.63677068690173
+          ],
+          [
+            1796820960,
+            0.0000017362295375533216,
+            0.000004105195696669173,
+            2.0767239881918112e-7,
+            3.4935831148614245e-7,
+            143.8620620622034
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "You guys are getting paid?",
+        "symbol": "GETPAID",
+        "coingecko_coin_id": null,
+        "address": "CAomNputdu6fBm4Perin9rBz97rv3QeHJC2dWRqipump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

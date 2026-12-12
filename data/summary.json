@@ -1,0 +1,522 @@
+{
+  "generated_at": "2026-12-09T13:06:32.426Z",
+  "source": "CoinGecko API v3 (Analyst plan, pro key) — /onchain new_pools & trending_pools (Solana), per-pool OHLCV (minute), single-pool snapshots, /coins/solana/market_chart",
+  "data_notes": "Two sampling rounds ~26 min apart on 2026-12-09. Round-1 pools (75) are the backtest universe — they were observed for ~26 min, so holds can actually be measured. Round-2-only pools (65) were discovered minutes before their OHLCV was fetched, so almost none of their trades could ever exit; they are counted in the cohort stats but NOT in the rule grid or LP table. Each pool's price path is its minute OHLCV from launch fetched with the Analyst key — but CoinGecko's OHLCV is trade-based, not wall-clock: it only has a candle for a minute in which the pool traded. The median pool has 2 candles spanning 2 minutes; most fresh pools stop trading within minutes of launch. Exits are therefore found by TIMESTAMP (first candle at/after entry + hold), not by candle count, and a trade with no candle after entry is marked at its entry price (it loses only slippage + fees) and counted as 'no exit observed' — never hidden. Dead = no OHLCV, <2 candles, last close <= 0, or round-2 reserve < $100 with zero volume. Dead pools are INCLUDED in every rule's numbers (no survivorship bias). Trade model: $25/$100/$500 size, 0.3% swap fee per side + $0.20 network/priority, constant-product slippage against the pool's reserve at discovery (exit reserve = round-2 reserve when known). Stops checked on candle closes only.",
+  "window": {
+    "round1_at": "2026-12-09T12:32:50.014Z",
+    "round2_at": "2026-12-09T12:58:44.049Z",
+    "gap_min": 26
+  },
+  "cohort": {
+    "pools_tracked": 140,
+    "cohort1": 75,
+    "cohort2": 65,
+    "backtest_universe": "cohort 1 only",
+    "dead": 30,
+    "dead_pct": 21.4,
+    "no_ohlcv": 0,
+    "median_age_at_discovery_min": 3,
+    "median_reserve_usd": 1392.4699500000002,
+    "median_fdv_usd": 1797.1580305,
+    "median_candles": 2,
+    "median_span_min": 2,
+    "dex": [
+      {
+        "dex": "pump-fun",
+        "count": 118,
+        "share_pct": 84.3,
+        "dead_pct": 22.9,
+        "median_reserve_usd": 1388.50095,
+        "median_fdv_usd": 1765.6212835000001
+      },
+      {
+        "dex": "pumpswap",
+        "count": 8,
+        "share_pct": 5.7,
+        "dead_pct": 0,
+        "median_reserve_usd": 16787.6881,
+        "median_fdv_usd": 13257.705455
+      },
+      {
+        "dex": "meteora-damm-v2",
+        "count": 8,
+        "share_pct": 5.7,
+        "dead_pct": 12.5,
+        "median_reserve_usd": 3.205001841959305,
+        "median_fdv_usd": 16994.35771
+      },
+      {
+        "dex": "meteora-dbc",
+        "count": 3,
+        "share_pct": 2.1,
+        "dead_pct": 33.3,
+        "median_reserve_usd": 24629.2956,
+        "median_fdv_usd": 24802.29898
+      },
+      {
+        "dex": "bags-fm",
+        "count": 1,
+        "share_pct": 0.7,
+        "dead_pct": 0,
+        "median_reserve_usd": 12733.5617,
+        "median_fdv_usd": 12714.58677
+      },
+      {
+        "dex": "meteora",
+        "count": 1,
+        "share_pct": 0.7,
+        "dead_pct": 100,
+        "median_reserve_usd": 10031.4788,
+        "median_fdv_usd": 300907.1547
+      },
+      {
+        "dex": "raydium-launchlab",
+        "count": 1,
+        "share_pct": 0.7,
+        "dead_pct": 0,
+        "median_reserve_usd": 1697.0915,
+        "median_fdv_usd": 1697.982083
+      }
+    ]
+  },
+  "rules": {
+    "best": {
+      "size": 25,
+      "entry": "launch",
+      "filter": "r5k",
+      "holdMin": 0,
+      "stop": 25,
+      "n": 10,
+      "skipped": 65,
+      "dead": 1,
+      "deadPct": 10,
+      "noExit": 0,
+      "noExitPct": 0,
+      "medianExitElapsedMin": 7,
+      "evPer100": -4.95,
+      "winPct": 40,
+      "medianRetPct": -8.7,
+      "meanRetPct": -4.9,
+      "worstRetPct": -101.1,
+      "bestRetPct": 147.9
+    },
+    "worst": {
+      "size": 500,
+      "entry": "discovery",
+      "filter": "any",
+      "holdMin": 5,
+      "stop": 50,
+      "n": 75,
+      "skipped": 0,
+      "dead": 8,
+      "deadPct": 10.7,
+      "noExit": 48,
+      "noExitPct": 64,
+      "medianExitElapsedMin": 0,
+      "evPer100": -57.92,
+      "winPct": 4,
+      "medianRetPct": -42.7,
+      "meanRetPct": -57.9,
+      "worstRetPct": -100.3,
+      "bestRetPct": 14.2
+    },
+    "default15": {
+      "size": 100,
+      "entry": "discovery",
+      "filter": "any",
+      "holdMin": 15,
+      "stop": 0,
+      "n": 75,
+      "skipped": 0,
+      "dead": 8,
+      "deadPct": 10.7,
+      "noExit": 48,
+      "noExitPct": 64,
+      "medianExitElapsedMin": 0,
+      "evPer100": -37.99,
+      "winPct": 4,
+      "medianRetPct": -13.5,
+      "meanRetPct": -38,
+      "worstRetPct": -100.5,
+      "bestRetPct": 57.9
+    }
+  },
+  "trending": {
+    "pools_tracked": 21,
+    "median_fdv_usd": 893750.293087917,
+    "median_reserve_usd": 81315.2322,
+    "median_volume_h24_usd": 503190.704588143,
+    "median_change_h24_pct": 0.736
+  },
+  "sol": {
+    "change_30d_pct": -29.356680883655905,
+    "drawdown_from_30d_peak_pct": -30.391520367036552,
+    "price_now_usd": 61.15315484473152,
+    "chart": [
+      {
+        "t": 1794229200000,
+        "v": 86.56608382742746
+      },
+      {
+        "t": 1794258000000,
+        "v": 86.5844066983128
+      },
+      {
+        "t": 1794286800000,
+        "v": 85.94438593367427
+      },
+      {
+        "t": 1794315600000,
+        "v": 84.85928188580866
+      },
+      {
+        "t": 1794344400000,
+        "v": 83.25281840453972
+      },
+      {
+        "t": 1794373200000,
+        "v": 82.74191071168032
+      },
+      {
+        "t": 1794402000000,
+        "v": 83.84929094273882
+      },
+      {
+        "t": 1794430800000,
+        "v": 84.95377681179384
+      },
+      {
+        "t": 1794459600000,
+        "v": 83.01561282482766
+      },
+      {
+        "t": 1794488400000,
+        "v": 82.1133046895113
+      },
+      {
+        "t": 1794517200000,
+        "v": 81.28611233769962
+      },
+      {
+        "t": 1794546000000,
+        "v": 78.32845019292486
+      },
+      {
+        "t": 1794574800000,
+        "v": 80.62405163188633
+      },
+      {
+        "t": 1794603600000,
+        "v": 79.8800101937093
+      },
+      {
+        "t": 1794632400000,
+        "v": 75.52293535920029
+      },
+      {
+        "t": 1794661200000,
+        "v": 75.55969929573082
+      },
+      {
+        "t": 1794690000000,
+        "v": 70.55552648285295
+      },
+      {
+        "t": 1794718800000,
+        "v": 70.94126476630544
+      },
+      {
+        "t": 1794747600000,
+        "v": 72.79328990860974
+      },
+      {
+        "t": 1794776400000,
+        "v": 71.87399073685735
+      },
+      {
+        "t": 1794805200000,
+        "v": 71.55099640118898
+      },
+      {
+        "t": 1794834000000,
+        "v": 70.64384441769883
+      },
+      {
+        "t": 1794862800000,
+        "v": 71.35494122811504
+      },
+      {
+        "t": 1794891600000,
+        "v": 72.97455203682186
+      },
+      {
+        "t": 1794920400000,
+        "v": 73.60596276146578
+      },
+      {
+        "t": 1794949200000,
+        "v": 72.9941360996688
+      },
+      {
+        "t": 1794978000000,
+        "v": 74.86641595755742
+      },
+      {
+        "t": 1795006800000,
+        "v": 74.23664297899316
+      },
+      {
+        "t": 1795035600000,
+        "v": 72.93590625177595
+      },
+      {
+        "t": 1795064400000,
+        "v": 74.53560793523285
+      },
+      {
+        "t": 1795093200000,
+        "v": 74.80384616209783
+      },
+      {
+        "t": 1795122000000,
+        "v": 73.00609926805298
+      },
+      {
+        "t": 1795150800000,
+        "v": 72.07616134574805
+      },
+      {
+        "t": 1795179600000,
+        "v": 71.09639146777506
+      },
+      {
+        "t": 1795208400000,
+        "v": 67.38007713188284
+      },
+      {
+        "t": 1795237200000,
+        "v": 65.97664099126305
+      },
+      {
+        "t": 1795266000000,
+        "v": 69.13980771795777
+      },
+      {
+        "t": 1795294800000,
+        "v": 70.4196350985512
+      },
+      {
+        "t": 1795323600000,
+        "v": 69.34519304344825
+      },
+      {
+        "t": 1795352400000,
+        "v": 70.15617634724731
+      },
+      {
+        "t": 1795381200000,
+        "v": 70.09712240474812
+      },
+      {
+        "t": 1795410000000,
+        "v": 71.2614061479384
+      },
+      {
+        "t": 1795438800000,
+        "v": 72.1449024701338
+      },
+      {
+        "t": 1795467600000,
+        "v": 72.72671618778101
+      },
+      {
+        "t": 1795496400000,
+        "v": 71.4692351053556
+      },
+      {
+        "t": 1795525200000,
+        "v": 70.61583333453639
+      },
+      {
+        "t": 1795554000000,
+        "v": 69.24767260231823
+      },
+      {
+        "t": 1795582800000,
+        "v": 68.67963529225135
+      },
+      {
+        "t": 1795611600000,
+        "v": 67.81306474270103
+      },
+      {
+        "t": 1795640400000,
+        "v": 70.54033788268504
+      },
+      {
+        "t": 1795669200000,
+        "v": 71.06294813095808
+      },
+      {
+        "t": 1795698000000,
+        "v": 70.89969868997062
+      },
+      {
+        "t": 1795726800000,
+        "v": 71.23292217037692
+      },
+      {
+        "t": 1795755600000,
+        "v": 72.67878833003445
+      },
+      {
+        "t": 1795784400000,
+        "v": 73.07968992873484
+      },
+      {
+        "t": 1795813200000,
+        "v": 71.93634738596042
+      },
+      {
+        "t": 1795842000000,
+        "v": 71.54701294948039
+      },
+      {
+        "t": 1795870800000,
+        "v": 70.84222090506434
+      },
+      {
+        "t": 1795899600000,
+        "v": 70.38782723425307
+      },
+      {
+        "t": 1795928400000,
+        "v": 70.33244769823752
+      },
+      {
+        "t": 1795957200000,
+        "v": 70.58364333223771
+      },
+      {
+        "t": 1795986000000,
+        "v": 71.90765858492908
+      },
+      {
+        "t": 1796014800000,
+        "v": 71.90368407122652
+      },
+      {
+        "t": 1796043600000,
+        "v": 71.37906591822413
+      },
+      {
+        "t": 1796072400000,
+        "v": 70.6485066730776
+      },
+      {
+        "t": 1796101200000,
+        "v": 73.46191637810944
+      },
+      {
+        "t": 1796130000000,
+        "v": 73.87108239610538
+      },
+      {
+        "t": 1796158800000,
+        "v": 73.52334838214183
+      },
+      {
+        "t": 1796187600000,
+        "v": 72.70509435696759
+      },
+      {
+        "t": 1796216400000,
+        "v": 72.30709424534746
+      },
+      {
+        "t": 1796245200000,
+        "v": 72.42654399769455
+      },
+      {
+        "t": 1796274000000,
+        "v": 70.54389271536117
+      },
+      {
+        "t": 1796302800000,
+        "v": 63.20469228789357
+      },
+      {
+        "t": 1796331600000,
+        "v": 68.29502432776384
+      },
+      {
+        "t": 1796360400000,
+        "v": 67.38102265681121
+      },
+      {
+        "t": 1796389200000,
+        "v": 65.97085210315697
+      },
+      {
+        "t": 1796418000000,
+        "v": 62.255886408436595
+      },
+      {
+        "t": 1796446800000,
+        "v": 56.95023978781494
+      },
+      {
+        "t": 1796475600000,
+        "v": 53.94687452133748
+      },
+      {
+        "t": 1796504400000,
+        "v": 56.472959049226475
+      },
+      {
+        "t": 1796533200000,
+        "v": 58.68107412829649
+      },
+      {
+        "t": 1796562000000,
+        "v": 61.43039978933328
+      },
+      {
+        "t": 1796590800000,
+        "v": 62.18994460555101
+      },
+      {
+        "t": 1796619600000,
+        "v": 61.759685747206895
+      },
+      {
+        "t": 1796648400000,
+        "v": 61.451212779318034
+      },
+      {
+        "t": 1796677200000,
+        "v": 59.542702551712416
+      },
+      {
+        "t": 1796706000000,
+        "v": 59.642723407104874
+      },
+      {
+        "t": 1796734800000,
+        "v": 59.89617006882908
+      },
+      {
+        "t": 1796763600000,
+        "v": 59.8902550125241
+      },
+      {
+        "t": 1796792400000,
+        "v": 59.555951923764475
+      },
+      {
+        "t": 1796819500000,
+        "v": 61.15315484473152
+      }
+    ]
+  }
+}

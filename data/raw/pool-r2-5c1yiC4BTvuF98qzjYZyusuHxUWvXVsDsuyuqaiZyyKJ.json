@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-12-09T13:02:12.590Z",
+  "address": "5c1yiC4BTvuF98qzjYZyusuHxUWvXVsDsuyuqaiZyyKJ",
+  "pool": {
+    "id": "solana_5c1yiC4BTvuF98qzjYZyusuHxUWvXVsDsuyuqaiZyyKJ",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.0000030722574611497174881856946418000418766629795571927418275527381",
+      "base_token_price_native_currency": "0.0000000501331587058113",
+      "quote_token_price_usd": "355.265214951515599981428282324901757210112499107694021793652844",
+      "quote_token_price_native_currency": "5.79722488399567",
+      "base_token_price_quote_token": "0.000000008647785744",
+      "quote_token_price_base_token": "115636537.446496",
+      "address": "5c1yiC4BTvuF98qzjYZyusuHxUWvXVsDsuyuqaiZyyKJ",
+      "name": "cludfler / NET",
+      "pool_name": "cludfler / NET",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:31:19Z",
+      "fdv_usd": "3072.257461",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "-4.775",
+        "h1": "-4.775",
+        "h6": "-4.775",
+        "h24": "-4.775"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 2,
+          "sells": 3,
+          "buyers": 2,
+          "sellers": 2,
+          "unique_traders": 2
+        },
+        "h1": {
+          "buys": 2,
+          "sells": 3,
+          "buyers": 2,
+          "sellers": 2,
+          "unique_traders": 2
+        },
+        "h6": {
+          "buys": 2,
+          "sells": 3,
+          "buyers": 2,
+          "sellers": 2,
+          "unique_traders": 2
+        },
+        "h24": {
+          "buys": 2,
+          "sells": 3,
+          "buyers": 2,
+          "sellers": 2,
+          "unique_traders": 2
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "411.258085118",
+        "h1": "411.258085118",
+        "h6": "411.258085118",
+        "h24": "411.258085118"
+      },
+      "reserve_in_usd": "2462.5412",
+      "locked_liquidity_percentage": "100.0",
+      "launchpad_details": {
+        "graduation_percentage": 0,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_6RsWLUYdhRgbSzLohWb3D1kmNpWUdCqyZQwSM3a6SQjP",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_NETqruv6aqCknkyHpuMCBiBM3kxkhTEMPqhqNNUWFUe",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pump-fun",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

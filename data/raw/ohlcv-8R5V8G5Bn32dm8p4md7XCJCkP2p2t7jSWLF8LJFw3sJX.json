@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:31.502Z",
+  "address": "8R5V8G5Bn32dm8p4md7XCJCkP2p2t7jSWLF8LJFw3sJX",
+  "response": {
+    "data": {
+      "id": "0b6b19b1-7ceb-49fc-80b0-e336cd405f49",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820000,
+            0.0000017432789800358325,
+            0.0000017594862320922737,
+            0.0000017432789800358325,
+            0.0000017594862320922737,
+            4.232795913681603
+          ],
+          [
+            1796819400,
+            0.0000018388962376530553,
+            0.0000020150080207511912,
+            0.0000017432789800358325,
+            0.0000017432789800358325,
+            297.49796857964026
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Apple ｜ Official Team",
+        "symbol": "AAPL",
+        "coingecko_coin_id": null,
+        "address": "8fM3FDz8cWPnEMYGzvPeYzJqgCon9ridH12sFgQBdcND"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

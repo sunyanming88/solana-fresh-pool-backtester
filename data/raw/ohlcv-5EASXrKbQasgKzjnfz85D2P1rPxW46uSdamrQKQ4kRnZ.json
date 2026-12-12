@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:53.908Z",
+  "address": "5EASXrKbQasgKzjnfz85D2P1rPxW46uSdamrQKQ4kRnZ",
+  "response": {
+    "data": {
+      "id": "dab58956-28e0-4a11-87b8-45c723cfe77f",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819400,
+            6.585632506170305e-7,
+            6.585632506170305e-7,
+            1.6001250369680013e-7,
+            1.6001250369680013e-7,
+            69.19018090371243
+          ],
+          [
+            1796819340,
+            0.0000017195327692833202,
+            0.0000033666536380789783,
+            5.073637906822121e-7,
+            6.585632506170305e-7,
+            463.21796400726777
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Screaming Vandal",
+        "symbol": "SCRVAN",
+        "coingecko_coin_id": null,
+        "address": "G2KGvK7MdLSkazeeZnui5KZNr3Eub7rQFdJitomgpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

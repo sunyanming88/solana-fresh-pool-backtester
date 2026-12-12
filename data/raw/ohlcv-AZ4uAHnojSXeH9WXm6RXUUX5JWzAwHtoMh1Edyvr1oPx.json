@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:35.710Z",
+  "address": "AZ4uAHnojSXeH9WXm6RXUUX5JWzAwHtoMh1Edyvr1oPx",
+  "response": {
+    "data": {
+      "id": "ba328a07-4ed3-4460-b3e9-17cf2e9b38cd",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819460,
+            0.000030118749446217588,
+            0.000030118749446217588,
+            0.000030103589151557797,
+            0.000030103589151557797,
+            1.109437996057383
+          ],
+          [
+            1796819400,
+            0.000001723502914892446,
+            0.00004583548056140038,
+            0.0000017031253023714465,
+            0.000030118749446217588,
+            593.891426005025
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "GREEN BITCOIN",
+        "symbol": "GREENBC",
+        "coingecko_coin_id": null,
+        "address": "GrGskYmq7SmXoL3RsMEKh4vNU21wyszTteq4Nozopump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T12:59:00.401Z",
+  "address": "Hpw2y6EpS2eee3dE1XazTMuKxbADEbR8QR1PVwCe3UAU",
+  "response": {
+    "data": {
+      "id": "061440b8-ecb5-4b09-928b-ffcb4e29c52d",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819460,
+            0.0000017233298776111893,
+            0.0000017242814737560063,
+            0.0000017233298776111893,
+            0.0000017242814737560063,
+            12.102397389315735
+          ],
+          [
+            1796819400,
+            0.0000017233298776111893,
+            0.0000017233298776111893,
+            0.0000017233298776111893,
+            0.0000017233298776111893,
+            12.09571832045488
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "MEME PLANET",
+        "symbol": "MEME PLANET",
+        "coingecko_coin_id": null,
+        "address": "6FPc6KJifD6hYbxzAtG43dvPj14aYJ6f8mZcMmT1pump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

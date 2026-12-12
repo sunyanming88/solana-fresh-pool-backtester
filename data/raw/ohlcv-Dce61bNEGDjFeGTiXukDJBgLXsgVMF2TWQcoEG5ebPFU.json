@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:01:15.165Z",
+  "address": "Dce61bNEGDjFeGTiXukDJBgLXsgVMF2TWQcoEG5ebPFU",
+  "response": {
+    "data": {
+      "id": "4d6254ef-3a9d-4f37-b11c-53eaa7835b35",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            0.0000017346634438830506,
+            0.0000017362048369954708,
+            0.0000017346634438830506,
+            0.0000017362048369954708,
+            6.120364151803622
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Chadmas Stocking",
+        "symbol": "CHADMAS",
+        "coingecko_coin_id": null,
+        "address": "DirKtLN6pBof6UX3udBvK61KTnoCoBUBza1eUH9UR9Gt"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

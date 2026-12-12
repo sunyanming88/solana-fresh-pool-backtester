@@ -1,0 +1,105 @@
+{
+  "fetched_at": "2026-12-09T13:02:18.623Z",
+  "address": "7df1CKAeZjz25Dgot9RnfLwbxDtBVck6zqwMcSc3AKkr",
+  "pool": {
+    "id": "solana_7df1CKAeZjz25Dgot9RnfLwbxDtBVck6zqwMcSc3AKkr",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.000000035683160876957917265367459323738081480286871034786392457919966",
+      "base_token_price_native_currency": "0.0000130044592290696",
+      "quote_token_price_usd": "61.31088381244475947226015651959388135739228939",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.00001300445923",
+      "quote_token_price_base_token": "76896.7000000003",
+      "address": "7df1CKAeZjz25Dgot9RnfLwbxDtBVck6zqwMcSc3AKkr",
+      "name": "QRL / SOL",
+      "pool_name": "QRL / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:31:04Z",
+      "fdv_usd": "322.0308515588",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "-97.378",
+        "h1": "-97.378",
+        "h6": "-97.378",
+        "h24": "-97.378"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 444,
+          "sells": 72,
+          "buyers": 428,
+          "sellers": 51,
+          "unique_traders": 430
+        },
+        "h1": {
+          "buys": 444,
+          "sells": 72,
+          "buyers": 428,
+          "sellers": 51,
+          "unique_traders": 430
+        },
+        "h6": {
+          "buys": 444,
+          "sells": 72,
+          "buyers": 428,
+          "sellers": 51,
+          "unique_traders": 430
+        },
+        "h24": {
+          "buys": 444,
+          "sells": 72,
+          "buyers": 428,
+          "sellers": 51,
+          "unique_traders": 430
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "8856.5208919356",
+        "h1": "8856.5208919356",
+        "h6": "8856.5208919356",
+        "h24": "8856.5208919356"
+      },
+      "reserve_in_usd": "1.7156",
+      "locked_liquidity_percentage": "100.0"
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_F1vMD1W8p9asTFnAaMQgmYSyhH7v5g93iB2wHjKKxaWD",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pumpswap",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

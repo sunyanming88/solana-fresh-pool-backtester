@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:00:47.754Z",
+  "address": "EEjqgKFfBmfb8RZ7Sf1ugDLus9BdTTA6ys2W7W4PkUWh",
+  "response": {
+    "data": {
+      "id": "95a70f43-16af-485d-b66d-48dd1243219a",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821140,
+            0.0000017679841394188993,
+            0.0000017679841394188993,
+            0.0000017638992854449085,
+            0.0000017638992854449085,
+            1.6096780750817445
+          ],
+          [
+            1796821020,
+            0.000001862769806061394,
+            0.0000020377223560861155,
+            0.0000017652492716833165,
+            0.0000017679841394188993,
+            308.5337540742965
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "FIGHT",
+        "symbol": "FIGHT",
+        "coingecko_coin_id": null,
+        "address": "7tMiEZs6oV4JXGH7UN1FubjmR7X1VtQwxCBn1DNaGtLA"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

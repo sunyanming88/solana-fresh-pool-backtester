@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:40.607Z",
+  "address": "75fZcSBCWERD4f7E4pnmCQJq3tWs5MchV6BcwUrtjUtb",
+  "response": {
+    "data": {
+      "id": "83b0541d-9564-497a-a777-4c85675d0498",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820960,
+            7.05835930664472e-7,
+            7.05835930664472e-7,
+            3.3095248819272213e-7,
+            3.7285725670410124e-7,
+            312.7084629760104
+          ],
+          [
+            1796820900,
+            0.0000019621145584277007,
+            0.0000021496516407642108,
+            7.05835930664472e-7,
+            7.05835930664472e-7,
+            799.0460153799884
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "buy and hold",
+        "symbol": "buyer",
+        "coingecko_coin_id": null,
+        "address": "3JjwqfcXhGoPrc7P7EcWZ4JGnfXKWkpDMhso4WkRpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

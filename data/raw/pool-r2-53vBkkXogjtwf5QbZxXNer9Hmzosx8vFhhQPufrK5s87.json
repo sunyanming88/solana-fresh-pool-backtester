@@ -1,0 +1,105 @@
+{
+  "fetched_at": "2026-12-09T13:02:52.002Z",
+  "address": "53vBkkXogjtwf5QbZxXNer9Hmzosx8vFhhQPufrK5s87",
+  "pool": {
+    "id": "solana_53vBkkXogjtwf5QbZxXNer9Hmzosx8vFhhQPufrK5s87",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.00006229590050994149230714723491293205177631874038576391139839198",
+      "base_token_price_native_currency": "0.000000809034052118508",
+      "quote_token_price_usd": "61.373398426366997678253377640872972923671225055",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.0000008090340521",
+      "quote_token_price_base_token": "1236041.91613621",
+      "address": "53vBkkXogjtwf5QbZxXNer9Hmzosx8vFhhQPufrK5s87",
+      "name": "Frostbot / SOL",
+      "pool_name": "Frostbot / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:29:49Z",
+      "fdv_usd": "60345.1597439396",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "0",
+        "h1": "59.611",
+        "h6": "59.611",
+        "h24": "59.611"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 0,
+          "sells": 1,
+          "buyers": 0,
+          "sellers": 1,
+          "unique_traders": 1
+        },
+        "h1": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        },
+        "h6": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        },
+        "h24": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "0.002367110604",
+        "h1": "0.1647941975",
+        "h6": "0.1647941975",
+        "h24": "0.1647941975"
+      },
+      "reserve_in_usd": "1.8023",
+      "locked_liquidity_percentage": null
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_7aH5pXmuReZ9dymSmJT586rNLyzpciRnWkrEZqKpmoon",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "meteora-damm-v2",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

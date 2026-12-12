@@ -1,0 +1,52 @@
+{
+  "fetched_at": "2026-12-09T12:58:56.171Z",
+  "address": "GooKUG8mQCSijM7hXk54Vmo7jYZuN5J85Kg9qDB2UMeM",
+  "response": {
+    "data": {
+      "id": "27bccd95-c65c-4423-8ddc-8cf6103b698e",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819580,
+            0.00001922240141742613,
+            0.000024896987766262582,
+            0.00001922240141742613,
+            0.0000212741277585065,
+            941.0244267965501
+          ],
+          [
+            1796819520,
+            0.00001379538557152525,
+            0.000019251874528160618,
+            0.00001379538557152525,
+            0.00001922240141742613,
+            3705.1212455996297
+          ],
+          [
+            1796819460,
+            0.000002656322885828897,
+            0.00001379538557152525,
+            0.000001910385443178581,
+            0.00001379538557152525,
+            3497.941098032775
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Bitcoin Cat",
+        "symbol": "BITCAT",
+        "coingecko_coin_id": null,
+        "address": "75z3YdSwFwxMSsVjhQyBpWQVz8pEVJBfKkBVb1T1pump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

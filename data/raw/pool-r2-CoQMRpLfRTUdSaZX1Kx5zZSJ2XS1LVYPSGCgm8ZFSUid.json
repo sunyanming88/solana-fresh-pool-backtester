@@ -1,0 +1,111 @@
+{
+  "fetched_at": "2026-12-09T13:02:23.970Z",
+  "address": "CoQMRpLfRTUdSaZX1Kx5zZSJ2XS1LVYPSGCgm8ZFSUid",
+  "pool": {
+    "id": "solana_CoQMRpLfRTUdSaZX1Kx5zZSJ2XS1LVYPSGCgm8ZFSUid",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.000000112239807350076580942620087226197052633353491115380385761073072",
+      "base_token_price_native_currency": "0.00000000183074682137044",
+      "quote_token_price_usd": "61.308208234963665797175158257062393956265167856",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.000000001830746821",
+      "quote_token_price_base_token": "546225173.424816",
+      "address": "CoQMRpLfRTUdSaZX1Kx5zZSJ2XS1LVYPSGCgm8ZFSUid",
+      "name": "Germ / SOL",
+      "pool_name": "Germ / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-09T12:30:48Z",
+      "fdv_usd": "224.4796148",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "-93.458",
+        "h1": "-93.458",
+        "h6": "-93.458",
+        "h24": "-93.458"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 78,
+          "sells": 72,
+          "buyers": 10,
+          "sellers": 10,
+          "unique_traders": 10
+        },
+        "h1": {
+          "buys": 78,
+          "sells": 72,
+          "buyers": 10,
+          "sellers": 10,
+          "unique_traders": 10
+        },
+        "h6": {
+          "buys": 78,
+          "sells": 72,
+          "buyers": 10,
+          "sellers": 10,
+          "unique_traders": 10
+        },
+        "h24": {
+          "buys": 78,
+          "sells": 72,
+          "buyers": 10,
+          "sellers": 10,
+          "unique_traders": 10
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "616.6781542996",
+        "h1": "616.6781542996",
+        "h6": "616.6781542996",
+        "h24": "616.6781542996"
+      },
+      "reserve_in_usd": "86.039",
+      "locked_liquidity_percentage": "100.0",
+      "launchpad_details": {
+        "graduation_percentage": 4.32,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_FgW7hrABNmXPVQeCqH54VUNtGoqq3ktfpzgviMfqpump",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pump-fun",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

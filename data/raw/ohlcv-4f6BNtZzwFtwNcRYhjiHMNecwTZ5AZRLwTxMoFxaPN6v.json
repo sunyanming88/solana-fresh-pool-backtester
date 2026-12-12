@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-09T13:02:00.754Z",
+  "address": "4f6BNtZzwFtwNcRYhjiHMNecwTZ5AZRLwTxMoFxaPN6v",
+  "response": {
+    "data": {
+      "id": "7676fd6c-94ab-4aa9-9c45-1036a3a4777b",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796820900,
+            0.0000017623602149113354,
+            0.0000030325802678729463,
+            0.0000017623602149113354,
+            0.0000030325802678729463,
+            124.27671359711763
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Feral Specter",
+        "symbol": "FERSPE",
+        "coingecko_coin_id": null,
+        "address": "Fer2jdx8HjsVMxn6VGuSfXTjpNtngWPCkkU31dSZpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:00:44.943Z",
+  "address": "FjvoCeVwQxMMhcr2t5a4kFyvzYLGXLxG3UBzMrPoLTmS",
+  "response": {
+    "data": {
+      "id": "eef6f67d-2119-459e-a26f-f2085487f333",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821080,
+            0.000002622505908950154,
+            0.0000031742391537799184,
+            1.4464523802396537e-8,
+            1.4464523802396537e-8,
+            229.56673040149337
+          ],
+          [
+            1796821020,
+            0.0000017448443860643968,
+            0.000004575542626830245,
+            7.428857199573563e-7,
+            0.000002622505908950154,
+            730.5070045710013
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "MAYHEM 100 BOOST",
+        "symbol": "BOOST",
+        "coingecko_coin_id": null,
+        "address": "5us3sipd7nRN3iasKLqoQyBqnzuvxgeY18EwHQRKpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

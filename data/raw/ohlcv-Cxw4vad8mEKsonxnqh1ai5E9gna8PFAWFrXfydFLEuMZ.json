@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-09T13:01:09.379Z",
+  "address": "Cxw4vad8mEKsonxnqh1ai5E9gna8PFAWFrXfydFLEuMZ",
+  "response": {
+    "data": {
+      "id": "4f29e1f0-203b-4d41-a428-75af62e6535e",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796821200,
+            0.0000017325534574334422,
+            0.0000017386104367836377,
+            0.0000017325534574334422,
+            0.0000017386104367836377,
+            9.8441545105838
+          ],
+          [
+            1796820960,
+            0.0000017325534574334422,
+            0.0000017325534574334422,
+            0.0000017325534574334422,
+            0.0000017325534574334422,
+            0.006120092051936739
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "Anonymous Baguette",
+        "symbol": "zeBaguette",
+        "coingecko_coin_id": null,
+        "address": "9s9jJAUruxSbeVPSFg2XRwCB5t9ztxPJSid48ztWpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}

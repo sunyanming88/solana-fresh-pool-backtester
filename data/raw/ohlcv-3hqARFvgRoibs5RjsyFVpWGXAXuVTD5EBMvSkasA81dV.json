@@ -1,0 +1,52 @@
+{
+  "fetched_at": "2026-12-09T12:59:25.887Z",
+  "address": "3hqARFvgRoibs5RjsyFVpWGXAXuVTD5EBMvSkasA81dV",
+  "response": {
+    "data": {
+      "id": "4535256c-8458-4c74-addd-829bbcdca788",
+      "type": "ohlcv_request_response",
+      "attributes": {
+        "ohlcv_list": [
+          [
+            1796819520,
+            2.407532658982118e-7,
+            2.407532658982118e-7,
+            2.39687251231501e-7,
+            2.39687251231501e-7,
+            0.04384936038751141
+          ],
+          [
+            1796819460,
+            3.317733528060566e-7,
+            3.6933075002489653e-7,
+            2.407532658982118e-7,
+            2.407532658982118e-7,
+            3.060175978730266
+          ],
+          [
+            1796819400,
+            0.0000017378422865454907,
+            0.0000026053231156052465,
+            3.317733528060566e-7,
+            3.317733528060566e-7,
+            114.39690534977646
+          ]
+        ]
+      }
+    },
+    "meta": {
+      "base": {
+        "name": "The Amazon Monkey",
+        "symbol": "ELIZABETH",
+        "coingecko_coin_id": null,
+        "address": "BJyACjqU6bP7oHhuPbiprbcEkjZDmKZKoL5k76Zdpump"
+      },
+      "quote": {
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "coingecko_coin_id": "wrapped-solana",
+        "address": "So11111111111111111111111111111111111111112"
+      }
+    }
+  }
+}
